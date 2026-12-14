@@ -1,23 +1,24 @@
 # The Product Photo Prompt Formula
 
-Entry for the make.fun bounty "The Product Photo Prompt Formula"
-(https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b).
+[![make.fun](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+![rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/Hardybooom/product-photo-prompt-formula/rank.svg)
+![reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/Hardybooom/product-photo-prompt-formula/reward.svg)
 
-`main.py` writes one reusable fill-in AI image prompt formula (plus one filled
-example) to `/output/entry.txt`. The formula locks every photographic decision
-as a slot — angle, lighting, background, lens, style — so a seller only swaps
-the product and one or two slot values.
+Entry for [The Product Photo Prompt Formula bounty on make.fun](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b).
 
-Design choices from marketplace practice (Shopee / Tokopedia / TikTok Shop):
+## The entry
 
-- Square 1:1 frame with the product filling 85% — the main-image norm on
-  Indonesian marketplaces.
-- Pure white `#FFFFFF` background option for main images, warm beige sweep
-  for lifestyle slots.
-- 85mm look at f/8: no wide-angle distortion on small products, whole product
-  and label sharp.
-- True-color lock and anti-glare / no-hands / no-text negatives: color drift
-  and invented props are the top causes of buyer complaints and returns.
+One reusable fill-in prompt formula that locks every photographic decision as
+a slot — product, angle, lighting, background, lens, style — plus one filled
+example (a matte ceramic mug), in 112 words.
 
-Run: `python3 main.py` → writes `/output/entry.txt` (705 characters,
-112 words; gate is 780 characters / under 120 words).
+The formula is tuned for Indonesian marketplace sellers: the product fills 85%
+of a 1:1 frame, the main-image background is pure white `#FFFFFF`, and the
+85mm f/8 lens slot keeps labels readable without distortion. A true-color lock
+and explicit negatives (no hands, no text, no extra props, no label glare)
+keep generated photos honest and catalog-ready.
+
+## How it runs
+
+`main.py` assembles the entry text from its parts, asserts the gate limits
+(1–780 characters, under 120 words), and writes `/output/entry.txt`.
